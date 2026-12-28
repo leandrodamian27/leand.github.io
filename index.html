@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b0c0b">
+<meta name="description" content="Leand — cámara, producción audiovisual y realización multicámara.">
+<meta property="og:title" content="Leand — Audiovisual">
+<meta property="og:description" content="Trabajos audiovisuales seleccionados.">
+<title>Leand — Audiovisual</title>
+<meta name="version" content="v26">
+<link rel="preconnect" href="https://i.ytimg.com">
+<link rel="preconnect" href="https://www.youtube-nocookie.com">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0b0c0b;--fg:#f1f1eb;--muted:#a1a39a;--line:#292b27;--accent:#d8f477;--pad:clamp(14px,3.4vw,52px);--radius-xl:18px;--radius-lg:14px;--radius-sm:10px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--fg);font-family:"Plus Jakarta Sans",Arial,Helvetica,sans-serif;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}button{font:inherit}
+header{height:62px;padding:0 var(--pad);display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);position:sticky;top:0;background:#0b0c0bf2;backdrop-filter:blur(14px);z-index:5}.logo{font-size:26px;font-weight:800;letter-spacing:-.075em;line-height:1}.logo span{color:var(--accent)}.social{display:flex;gap:22px;font-size:10px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#c3c5bb}.social a:last-child{color:var(--accent)}.social a:hover{color:var(--accent)}
+main{padding:0 var(--pad)}.kicker{display:flex;align-items:center;gap:12px;color:#9b9e94;font-size:9px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;padding:31px 0 14px}.kicker:before{content:"";height:1px;width:22px;background:var(--accent)}.featured{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.feature{display:block;position:relative;overflow:hidden;background:#1b1d18;aspect-ratio:16/9;isolation:isolate;border:1px solid #ffffff12;border-radius:var(--radius-xl);box-shadow:0 8px 28px #0002;transition:border-color .35s ease,transform .35s ease,box-shadow .35s ease}.feature img,.tile img{display:block;width:100%;height:100%;object-fit:cover;transition:filter .38s ease;filter:brightness(.9) saturate(.96);position:relative;z-index:0}.feature:hover img,.tile:hover img{filter:brightness(1) saturate(1.05)}.feature:hover,.tile:hover{border-color:#d8f47755;box-shadow:0 12px 34px #0005}.feature:after,.tile:after{content:"";position:absolute;inset:0;z-index:3;pointer-events:none;background:linear-gradient(0deg,#000c 0%,#0004 30%,transparent 68%)}
+.yt-preview{position:absolute;inset:0;z-index:1;overflow:hidden;background:#000;pointer-events:none;animation:preview-in .22s ease-out both}
+.yt-preview iframe{display:block;width:100%;height:100%;border:0;pointer-events:none}
+@keyframes preview-in{from{opacity:0}to{opacity:1}}.feature-content{position:absolute;z-index:4;left:20px;right:18px;bottom:17px;display:flex;align-items:end;justify-content:space-between;gap:12px}.feature-title{min-width:0}.feature-title strong{display:block;font-size:clamp(18px,2.1vw,30px);font-weight:600;letter-spacing:-.035em;line-height:1.1}.feature-title small{display:block;margin-top:7px;font-size:9px;font-weight:600;color:#e0e1d9;letter-spacing:.08em;text-transform:uppercase}.play{width:39px;height:39px;border:1px solid #ffffffa0;border-radius:50%;display:grid;place-items:center;flex:none;background:#08090894;backdrop-filter:blur(7px);font-size:12px}
+.section-label{display:flex;align-items:center;justify-content:space-between;margin:64px 0 15px;padding-bottom:12px;border-bottom:1px solid var(--line);font-size:9px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;color:#9b9e94}.section-label span:last-child{color:#686b61}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 12px}.project{min-width:0}.tile{display:block;position:relative;aspect-ratio:16/9;overflow:hidden;background:#1b1d18;border:1px solid #ffffff12;border-radius:var(--radius-lg);box-shadow:0 5px 20px #0002;transition:border-color .35s ease,box-shadow .35s ease}.tile:after{background:linear-gradient(0deg,#0009,transparent 48%)}.tile .play{position:absolute;right:11px;bottom:10px;width:31px;height:31px;font-size:10px;z-index:4}.caption{display:block;padding:8px 1px 0}.caption strong{display:block;font-size:clamp(11px,1.1vw,14px);font-weight:600;letter-spacing:-.015em;line-height:1.4}.caption small{display:block;margin-top:4px;font-size:8px;font-weight:500;color:#9b9e94;letter-spacing:.05em;text-transform:uppercase}
+.more{display:flex;justify-content:flex-end;margin:34px 0 52px}.more a{font-size:9px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);border-bottom:1px solid #d8f47780;padding-bottom:7px}
+
+.collabs{display:flex;align-items:flex-start;justify-content:center;flex-wrap:wrap;gap:clamp(20px,4.4vw,60px);padding:8px 0 4px;margin:0 0 10px}
+.collab{width:100px;display:flex;flex-direction:column;align-items:center;gap:9px;text-align:center;min-width:0;transition:transform .25s ease}
+.collab:hover,.collab:focus-visible{transform:translateY(-4px);outline:none}
+.collab-avatar{width:76px;height:76px;padding:2.5px;border-radius:50%;background:linear-gradient(135deg,#f4c46b 0%,#df6488 42%,#9a57aa 68%,#50a6d2 100%);box-shadow:0 6px 22px #0005;transition:box-shadow .25s ease,filter .25s ease}
+.collab:hover .collab-avatar{box-shadow:0 8px 26px #0008;filter:saturate(1.1)}
+.collab-avatar-inner{width:100%;height:100%;border-radius:50%;overflow:hidden;border:3px solid var(--bg);background:#22251f;display:grid;place-items:center;position:relative}
+.collab-avatar-inner img{width:100%;height:100%;object-fit:cover;display:block;position:absolute;inset:0}
+.collab-fallback{font-size:19px;font-weight:800;letter-spacing:-.07em;color:#eceee6}
+.collab-name{font-size:9px;font-weight:700;letter-spacing:-.025em;line-height:1.2;white-space:normal;overflow-wrap:anywhere;max-width:100px;min-height:2.4em;display:flex;align-items:flex-start;justify-content:center}
+.collab-handle{font-size:8px;font-weight:500;color:#96998f;letter-spacing:.015em;line-height:1.2;white-space:nowrap}
+.avatar-credit{font-size:7px;color:#62665d;text-align:center;margin:5px 0 4px}
+.avatar-credit a{color:#85897d;text-decoration:underline;text-underline-offset:2px}
+@media(max-width:700px){.collabs{justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto;gap:22px;padding:7px 2px 12px;margin-right:calc(var(--pad)*-1);padding-right:var(--pad);scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none}.collabs::-webkit-scrollbar{display:none}.collab{flex:0 0 78px;width:78px;scroll-snap-align:start;gap:8px}.collab-avatar{width:68px;height:68px}.collab-name{font-size:8px;max-width:78px;min-height:2.4em}.collab-handle{font-size:7px}}
+
+footer{border-top:1px solid var(--line);padding:20px var(--pad) calc(20px + env(safe-area-inset-bottom));display:flex;align-items:center;justify-content:space-between;gap:14px;font-size:9px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#85877e}footer a{color:var(--accent)}
+.contact-band{margin:64px 0 46px;padding:22px 24px;border:1px solid var(--line);border-radius:var(--radius-lg);display:flex;align-items:center;justify-content:space-between;gap:18px;color:#909389;font-size:9px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;background:linear-gradient(135deg,#ffffff08,transparent 58%)}
+.contact-band a{display:flex;align-items:center;gap:18px;color:var(--fg);letter-spacing:normal;text-transform:none}
+.contact-band strong{font-size:clamp(17px,2.2vw,24px);font-weight:600;letter-spacing:-.045em}
+.contact-band b{font-size:10px;color:var(--accent);font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+@media(max-width:700px){.contact-band{margin:42px 0 30px;align-items:flex-start;flex-direction:column;gap:14px}.contact-band a{width:100%;justify-content:space-between}.contact-band strong{font-size:21px}}
+dialog{padding:0;border:1px solid #45483d;border-radius:var(--radius-xl);overflow:hidden;background:#080908;color:var(--fg);width:min(1100px,96vw);max-width:none;box-shadow:0 20px 100px #000c}dialog::backdrop{background:#000d;backdrop-filter:blur(8px)}.modal-head{height:48px;padding:0 13px 0 17px;display:flex;align-items:center;justify-content:space-between;gap:15px}.modal-head strong{font-size:12px;font-weight:600;letter-spacing:-.02em}.modal-actions{display:flex;gap:12px;align-items:center}.yt-link{font-size:9px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}.close{width:30px;height:30px;border:1px solid #393c34;border-radius:50%;background:transparent;color:white;cursor:pointer}.screen{aspect-ratio:16/9;background:#000;overflow:hidden}.screen iframe{width:100%;height:100%;border:0;display:block}
+@media(max-width:700px){.feature{border-radius:var(--radius-lg)}.tile{border-radius:12px}.contact-band{padding:18px;border-radius:12px}dialog{width:calc(100vw - 20px);border-radius:14px}header{height:54px}.logo{font-size:24px}.social{gap:14px;font-size:9px}.kicker{padding:24px 0 12px;font-size:8px}.featured{grid-template-columns:1fr;gap:9px}.feature{aspect-ratio:16/9}.feature-content{left:13px;right:12px;bottom:11px}.feature-title strong{font-size:21px}.feature-title small{font-size:8px;margin-top:5px}.play{width:34px;height:34px}.section-label{margin-top:43px;font-size:8px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 8px}.caption{display:block;padding-top:7px}.caption strong{display:block;font-size:11px;line-height:1.35}.caption small{display:block;margin-top:4px;font-size:7px}.tile .play{right:8px;bottom:8px;width:28px;height:28px}.more{margin:28px 0 36px}footer{font-size:8px}}
+/* Profundidad 3D sutil: solo en dispositivos con puntero */
+@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+  .feature,.tile{transform:perspective(1100px) rotateX(var(--tilt-x,0deg)) rotateY(var(--tilt-y,0deg)) translateY(var(--lift,0px));transform-style:preserve-3d;will-change:transform;transition:transform .2s ease-out,border-color .32s ease,box-shadow .32s ease}
+  .feature img,.tile img{transform:none}
+  .feature:hover,.tile:hover,.feature:focus-visible,.tile:focus-visible{--lift:-4px}
+  .feature .feature-content,.tile .play{transform:translateZ(8px)}
+  .feature:before,.tile:before{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;opacity:0;border-radius:inherit;background:radial-gradient(circle at var(--pointer-x,50%) var(--pointer-y,50%),#ffffff20,transparent 46%);transition:opacity .28s ease}
+  .feature:hover:before,.tile:hover:before,.feature:focus-visible:before,.tile:focus-visible:before{opacity:1}
+  .feature:hover .play,.tile:hover .play,.feature:focus-visible .play,.tile:focus-visible .play{background:#f3f6f7;color:#11151a;border-color:#f3f6f7}
+  .feature .play,.tile .play{transition:background .25s ease,color .25s ease,border-color .25s ease}
+}
+@media (hover:none){.feature:active,.tile:active{filter:brightness(.96)}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
+
+/* Cursor personalizado: silueta exacta de la referencia, estrecha y con borde uniforme. */
+@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+  body.custom-cursor, body.custom-cursor *{cursor:none!important}
+  .cursor-arrow{position:fixed;left:0;top:0;z-index:10000;width:25px;height:32.65px;pointer-events:none;opacity:0;will-change:transform;filter:drop-shadow(0 0 1px #ffffff80) drop-shadow(0 1px 1px #0009)}
+  .cursor-arrow svg{display:block;width:100%;height:100%;overflow:visible;transform-origin:0 0;transition:transform .12s ease}
+  .cursor-arrow .cursor-idle,.cursor-arrow .cursor-active{transition:opacity .12s ease}
+  .cursor-arrow .cursor-active{opacity:0}
+  .cursor-arrow.is-active .cursor-idle{opacity:0}
+  .cursor-arrow.is-active .cursor-active{opacity:1}
+  body.custom-cursor.cursor-ready .cursor-arrow{opacity:1}
+  .cursor-arrow.is-pressed svg{transform:scale(.96)}
+  .cursor-arrow.is-hidden{opacity:0!important}
+}
+@media(hover:none),(pointer:coarse),(prefers-reduced-motion:reduce){.cursor-arrow{display:none!important}}
+
+</style>
+</head>
+<body>
+<header>
+  <a class="logo" href="#top">leand<span>.</span></a>
+</header>
+<main id="top">
+  <div class="kicker">TRABAJOS SELECCIONADOS · CÁMARA / PRODUCCIÓN / LIVE</div>
+  <section class="featured" aria-label="Proyectos destacados">
+    <a class="feature video" href="https://www.youtube.com/watch?v=peVMLXDKl3k" data-id="peVMLXDKl3k" data-title="Experto en sexo: Los 7 secretos sobre el sexo (Maestro Norberto)">
+      <img fetchpriority="high" src="https://i.ytimg.com/vi/peVMLXDKl3k/maxresdefault.jpg" alt="Maestro Norberto en Al Fallo Podcast">
+      <span class="feature-content"><span class="feature-title"><strong>Experto en sexo: Los 7 secretos sobre el sexo (Maestro Norberto)</strong><small>Director de cámaras</small></span><span class="play">▶</span></span>
+    </a>
+    <a class="feature video" href="https://www.youtube.com/watch?v=E4r_TqFnzc0" data-id="E4r_TqFnzc0" data-title="Un poco de ruido - 1ra Prueba de cámaras">
+      <img loading="eager" src="https://i.ytimg.com/vi/E4r_TqFnzc0/maxresdefault.jpg" alt="Estudio de Un Poco de Ruido en la primera prueba de cámaras">
+      <span class="feature-content"><span class="feature-title"><strong>Un poco de ruido - 1ra Prueba de cámaras</strong><small>Técnico de audio y video</small></span><span class="play">▶</span></span>
+    </a>
+  </section>
+
+  <div class="section-label"><span>Más trabajos</span><span>Deslizá para explorar ↘</span></div>
+  <section class="grid" aria-label="Más trabajos audiovisuales">
+    <article class="project"><a class="tile video" href="https://www.youtube.com/watch?v=NpqXRODuR8s" data-id="NpqXRODuR8s" data-title="Boxee en Las Peleas Callejeras mas famosas de Argentina"><img loading="lazy" src="https://i.ytimg.com/vi/NpqXRODuR8s/maxresdefault.jpg" alt="Faty Danura en Santas Peleas"><span class="play">▶</span></a><div class="caption"><strong>Boxee en Las Peleas Callejeras mas famosas de Argentina</strong><small>Santas Peleas · Multicámara</small></div></article>
+    <article class="project"><a class="tile video" href="https://www.youtube.com/watch?v=0xKsFGGO1pU" data-id="0xKsFGGO1pU" data-title="Lichigapp se Enfrenta a las 4 Rutinas Más Extremas del Fitness"><img loading="lazy" src="https://i.ytimg.com/vi/0xKsFGGO1pU/maxresdefault.jpg" alt="Lichigapp en Entreno TV"><span class="play">▶</span></a><div class="caption"><strong>Lichigapp se Enfrenta a las 4 Rutinas Más Extremas del Fitness</strong><small>Cámara</small></div></article>
+    <article class="project"><a class="tile video" href="https://www.youtube.com/watch?v=3BS0GKRFNvU" data-id="3BS0GKRFNvU" data-title="Los Mejores y Peores ejercicios para ganar Musculo (Canin y Repollo)"><img loading="lazy" src="https://i.ytimg.com/vi/3BS0GKRFNvU/maxresdefault.jpg" alt="Canin y Gerardo Repollo en el gimnasio"><span class="play">▶</span></a><div class="caption"><strong>Los Mejores y Peores ejercicios para ganar Musculo (Canin y Repollo)</strong><small>Cámara</small></div></article>
+    <article class="project"><a class="tile video" href="https://www.youtube.com/watch?v=49FvuhiaV3M" data-id="49FvuhiaV3M" data-title="Culturistas Mujeres vs Hombres Principiantes | ¿Quién Tiene Más Fuerza?"><img loading="lazy" src="https://i.ytimg.com/vi/49FvuhiaV3M/maxresdefault.jpg" alt="Producción multicámara"><span class="play">▶</span></a><div class="caption"><strong>Culturistas Mujeres vs Hombres Principiantes | ¿Quién Tiene Más Fuerza?</strong><small>Realización multicámara</small></div></article>
+    <article class="project"><a class="tile video" href="https://www.youtube.com/watch?v=OabqqTF20qI" data-id="OabqqTF20qI" data-title="&quot;Malentendido&quot; corto de 7 Segundos Ariana Otero - Kipu"><img loading="lazy" src="https://i.ytimg.com/vi/OabqqTF20qI/maxresdefault.jpg" alt="7SIFF 2025"><span class="play">▶</span></a><div class="caption"><strong>"Malentendido" corto de 7 Segundos Ariana Otero - Kipu</strong><small>Producción · 7SIFF 2025</small></div></article>
+    <article class="project"><a class="tile video" href="https://www.youtube.com/watch?v=Y_u06iHPaeI" data-id="Y_u06iHPaeI" data-title="NUDOS | TRAILER"><img loading="lazy" src="https://i.ytimg.com/vi/Y_u06iHPaeI/maxresdefault.jpg" alt="Miniserie"><span class="play">▶</span></a><div class="caption"><strong>NUDOS | TRAILER</strong><small>Continuidad</small></div></article>
+    <article class="project"><a class="tile video" href="https://www.youtube.com/watch?v=4Rw92mVzh7E" data-id="4Rw92mVzh7E" data-title="Jota Ferrer - De Sobra"><img loading="lazy" src="https://i.ytimg.com/vi/4Rw92mVzh7E/maxresdefault.jpg" alt="Videoclip"><span class="play">▶</span></a><div class="caption"><strong>Jota Ferrer - De Sobra</strong><small>Asistente de arte</small></div></article>
+    <article class="project"><a class="tile video" href="https://www.youtube.com/watch?v=bRVAcJVbtgY" data-id="bRVAcJVbtgY" data-title="Mermelada - Corto"><img loading="lazy" src="https://i.ytimg.com/vi/bRVAcJVbtgY/maxresdefault.jpg" alt="Cortometraje"><span class="play">▶</span></a><div class="caption"><strong>Mermelada - Corto</strong><small>Producción y dirección</small></div></article>
+    <article class="project"><a class="tile video" href="https://www.youtube.com/watch?v=mSZJD8B1I4Q" data-id="mSZJD8B1I4Q" data-title="&quot;La Comanda&quot; corto de 7 Segundos Ariana Otero - Kipu"><img loading="lazy" src="https://i.ytimg.com/vi/mSZJD8B1I4Q/maxresdefault.jpg" alt="7SIFF 2024"><span class="play">▶</span></a><div class="caption"><strong>"La Comanda" corto de 7 Segundos Ariana Otero - Kipu</strong><small>Producción · 7SIFF 2024</small></div></article>
+  </section>
+  <section class="collab-section" aria-label="Cuentas de Instagram con las que trabajé">
+    <div class="section-label"><span>Colaboraciones</span><span>Instagram · 13 perfiles</span></div>
+    <div class="collabs">
+    <a class="collab" href="https://www.instagram.com/avanzaproducciones/" target="_blank" rel="noopener noreferrer" aria-label="Abrir Instagram @avanzaproducciones">
+      <span class="collab-avatar"><span class="collab-avatar-inner"><span class="collab-fallback" aria-hidden="true">A</span><img src="assets/instagram/avanzaproducciones.jpg" data-profile="avanzaproducciones" alt="Foto de perfil de @avanzaproducciones" loading="lazy" decoding="async" onerror="if(this.dataset.fallback){const fallback=this.dataset.fallback;this.removeAttribute('data-fallback');this.src=fallback}else{this.style.display='none'}"></span></span>
+      <span class="collab-name">@avanzaproducciones</span>
+    </a>
+    <a class="collab" href="https://www.instagram.com/unpocoderuidook/" target="_blank" rel="noopener noreferrer" aria-label="Abrir Instagram @unpocoderuidook">
+      <span class="collab-avatar"><span class="collab-avatar-inner"><span class="collab-fallback" aria-hidden="true">U</span><img src="assets/instagram/unpocoderuidook.jpg" data-profile="unpocoderuidook" alt="Foto de perfil de @unpocoderuidook" loading="lazy" decoding="async" onerror="if(this.dataset.fallback){const fallback=this.dataset.fallback;this.removeAttribute('data-fallback');this.src=fallback}else{this.style.display='none'}"></span></span>
+      <span class="collab-name">@unpocoderuidook</span>
+    </a>
+    <a class="collab" href="https://www.instagram.com/freeflowok/" target="_blank" rel="noopener noreferrer" aria-label="Abrir Instagram @freeflowok">
+      <span class="collab-avatar"><span class="collab-avatar-inner"><span class="collab-fallback" aria-hidden="true">F</span><img src="assets/instagram/freeflowok.jpg" data-profile="freeflowok" alt="Foto de perfil de @freeflowok" loading="lazy" decoding="async" onerror="if(this.dataset.fallback){const fallback=this.dataset.fallback;this.removeAttribute('data-fallback');this.src=fallback}else{this.style.display='none'}"></span></span>
+      <span class="collab-name">@freeflowok</span>
+    </a>
+    <a class="collab" href="https://www.instagram.com/estiloracer.tv/" target="_blank" rel="noopener noreferrer" aria-label="Abrir Instagram @estiloracer.tv">
+      <span class="collab-avatar"><span class="collab-avatar-inner"><span class="collab-fallback" aria-hidden="true">ET</span><img src="assets/instagram/estiloracer.tv.jpg" data-profile="estiloracer.tv" alt="Foto de perfil de @estiloracer.tv" loading="lazy" decoding="async" onerror="if(this.dataset.fallback){const fallback=this.dataset.fallback;this.removeAttribute('data-fallback');this.src=fallback}else{this.style.display='none'}"></span></span>
+      <span class="collab-name">@estiloracer.tv</span>
+    </a>
+    <a class="collab" href="https://www.instagram.com/alfallopodcast/" target="_blank" rel="noopener noreferrer" aria-label="Abrir Instagram @alfallopodcast">
+      <span class="collab-avatar"><span class="collab-avatar-inner"><span class="collab-fallback" aria-hidden="true">A</span><img src="assets/instagram/alfallopodcast.jpg" data-profile="alfallopodcast" alt="Foto de perfil de @alfallopodcast" loading="lazy" decoding="async" onerror="if(this.dataset.fallback){const fallback=this.dataset.fallback;this.removeAttribute('data-fallback');this.src=fallback}else{this.style.display='none'}"></span></span>
+      <span class="collab-name">@alfallopodcast</span>
+    </a>
+    <a class="collab" href="https://www.instagram.com/ultimarondaok/" target="_blank" rel="noopener noreferrer" aria-label="Abrir Instagram @ultimarondaok">
+      <span class="collab-avatar"><span class="collab-avatar-inner"><span class="collab-fallback" aria-hidden="true">U</span><img src="assets/instagram/ultimarondaok.jpg" data-profile="ultimarondaok" alt="Foto de perfil de @ultimarondaok" loading="lazy" decoding="async" onerror="if(this.dataset.fallback){const fallback=this.dataset.fallback;this.removeAttribute('data-fallback');this.src=fallback}else{this.style.display='none'}"></span></span>
+      <span class="collab-name">@ultimarondaok</span>
+    </a>
+    <a class="collab" href="https://www.instagram.com/golomitas/" target="_blank" rel="noopener noreferrer" aria-label="Abrir Instagram @golomitas">
+      <span class="collab-avatar"><span class="collab-avatar-inner"><span class="collab-fallback" aria-hidden="true">G</span><img src="assets/instagram/golomitas.jpg" data-profile="golomitas" alt="Foto de perfil de @golomitas" loading="lazy" decoding="async" onerror="if(this.dataset.fallback){const fallback=this.dataset.fallback;this.removeAttribute('data-fallback');this.src=fallback}else{this.style.display='none'}"></span></span>
+      <span class="collab-name">@golomitas</span>
+    </a>
+    <a class="collab" href="https://www.instagram.com/donignaciodistribuidora/" target="_blank" rel="noopener noreferrer" aria-label="Abrir Instagram @donignaciodistribuidora">
+      <span class="collab-avatar"><span class="collab-avatar-inner"><span class="collab-fallback" aria-hidden="true">D</span><img src="assets/instagram/donignaciodistribuidora.jpg" data-profile="donignaciodistribuidora" alt="Foto de perfil de @donignaciodistribuidora" loading="lazy" decoding="async" onerror="if(this.dataset.fallback){const fallback=this.dataset.fallback;this.removeAttribute('data-fallback');this.src=fallback}else{this.style.display='none'}"></span></span>
+      <span class="collab-name">@donignaciodistribuidora</span>
+    </a>
+    <a class="collab" href="https://www.instagram.com/lichigapp/" target="_blank" rel="noopener noreferrer" aria-label="Abrir Instagram @lichigapp">
+      <span class="collab-avatar"><span class="collab-avatar-inner"><span class="collab-fallback" aria-hidden="true">L</span><img src="assets/instagram/lichigapp.jpg" data-profile="lichigapp" alt="Foto de perfil de @lichigapp" loading="lazy" decoding="async" onerror="if(this.dataset.fallback){const fallback=this.dataset.fallback;this.removeAttribute('data-fallback');this.src=fallback}else{this.style.display='none'}"></span></span>
+      <span class="collab-name">@lichigapp</span>
+    </a>
+    <a class="collab" href="https://www.instagram.com/fatiidanura/" target="_blank" rel="noopener noreferrer" aria-label="Abrir Instagram @fatiidanura">
+      <span class="collab-avatar"><span class="collab-avatar-inner"><span class="collab-fallback" aria-hidden="true">F</span><img src="assets/instagram/fatiidanura.jpg" data-profile="fatiidanura" alt="Foto de perfil de @fatiidanura" loading="lazy" decoding="async" onerror="if(this.dataset.fallback){const fallback=this.dataset.fallback;this.removeAttribute('data-fallback');this.src=fallback}else{this.style.display='none'}"></span></span>
+      <span class="collab-name">@fatiidanura</span>
+    </a>
+    <a class="collab" href="https://www.instagram.com/tadesanchez_/" target="_blank" rel="noopener noreferrer" aria-label="Abrir Instagram @tadesanchez_">
+      <span class="collab-avatar"><span class="collab-avatar-inner"><span class="collab-fallback" aria-hidden="true">T</span><img src="assets/instagram/tadesanchez_.jpg" data-profile="tadesanchez_" alt="Foto de perfil de @tadesanchez_" loading="lazy" decoding="async" onerror="if(this.dataset.fallback){const fallback=this.dataset.fallback;this.removeAttribute('data-fallback');this.src=fallback}else{this.style.display='none'}"></span></span>
+      <span class="collab-name">@tadesanchez_</span>
+    </a>
+    <a class="collab" href="https://www.instagram.com/entreno.com.ar/" target="_blank" rel="noopener noreferrer" aria-label="Abrir Instagram @entreno.com.ar">
+      <span class="collab-avatar"><span class="collab-avatar-inner"><span class="collab-fallback" aria-hidden="true">EC</span><img src="assets/instagram/entreno.com.ar.jpg" data-profile="entreno.com.ar" alt="Foto de perfil de @entreno.com.ar" loading="lazy" decoding="async" onerror="if(this.dataset.fallback){const fallback=this.dataset.fallback;this.removeAttribute('data-fallback');this.src=fallback}else{this.style.display='none'}"></span></span>
+      <span class="collab-name">@entreno.com.ar</span>
+    </a>
+    <a class="collab" href="https://www.instagram.com/kipu.prod/" target="_blank" rel="noopener noreferrer" aria-label="Abrir Instagram @kipu.prod">
+      <span class="collab-avatar"><span class="collab-avatar-inner"><span class="collab-fallback" aria-hidden="true">KP</span><img src="assets/instagram/kipu.prod.jpg" data-profile="kipu.prod" alt="Foto de perfil de @kipu.prod" loading="lazy" decoding="async" onerror="if(this.dataset.fallback){const fallback=this.dataset.fallback;this.removeAttribute('data-fallback');this.src=fallback}else{this.style.display='none'}"></span></span>
+      <span class="collab-name">@kipu.prod</span>
+    </a>
+    </div>
+  </section>
+<section class="contact-band" aria-label="Tarifas y presupuestos"><span>¿TENÉS UN PROYECTO?</span><a href="https://www.instagram.com/leand.produ/" target="_blank" rel="noopener"><strong>Tarifas & presupuestos</strong><b>Instagram ↗</b></a></section>
+</main>
+<footer><span>LEAND © 2026</span><span>BUENOS AIRES · ARGENTINA</span></footer>
+
+<div class="cursor-arrow" aria-hidden="true"><svg viewBox="0 0 494 645" xmlns="http://www.w3.org/2000/svg">
+<g class="cursor-idle"><path d="M 8 8 L 486 408 L 187 411 L 8 637 Z" fill="#050607" stroke="#050607" stroke-width="8" stroke-linejoin="miter"/><path d="M 49 94 L 377 374 L 185 374 L 49 548 Z" fill="#c3cbd1"/></g>
+<g class="cursor-active"><path d="M 8 8 L 486 408 L 187 411 L 8 637 Z" fill="#050607" stroke="#050607" stroke-width="8" stroke-linejoin="miter"/><path d="M 49 94 L 377 374 L 185 374 L 49 548 Z" fill="#50c4ef"/></g>
+</svg></div>
+<dialog id="player"><div class="modal-head"><strong id="player-title">Proyecto</strong><div class="modal-actions"><a id="youtube-link" class="yt-link" target="_blank" rel="noopener">ABRIR EN YOUTUBE ↗</a><button class="close" id="close" aria-label="Cerrar">×</button></div></div><div class="screen" id="screen"></div></dialog>
+<script>
+const modal=document.querySelector('#player'),screen=document.querySelector('#screen'),title=document.querySelector('#player-title'),yt=document.querySelector('#youtube-link');
+let activeVideoLink=null;
+const variants=['maxresdefault.jpg','hq720.jpg','sddefault.jpg','hqdefault.jpg','mqdefault.jpg'];
+
+// Mantiene los títulos alineados con YouTube usando su endpoint público oEmbed.
+// No requiere API key ni créditos; el título local queda como respaldo si falla.
+async function refreshYouTubeTitle(link){
+  const id=link.dataset.id;
+  if(!id)return;
+  try{
+    const videoUrl='https://www.youtube.com/watch?v='+encodeURIComponent(id);
+    const endpoint='https://www.youtube.com/oembed?format=json&url='+encodeURIComponent(videoUrl);
+    const response=await fetch(endpoint,{headers:{Accept:'application/json'},cache:'force-cache'});
+    if(!response.ok)return;
+    const metadata=await response.json();
+    const currentTitle=typeof metadata.title==='string'?metadata.title.trim():'';
+    if(!currentTitle)return;
+    link.dataset.title=currentTitle;
+    const titleNode=link.classList.contains('feature')
+      ?link.querySelector('.feature-title strong')
+      :link.closest('.project')?.querySelector('.caption strong');
+    if(titleNode)titleNode.textContent=currentTitle;
+    if(activeVideoLink===link&&modal.open){
+      title.textContent=currentTitle;
+      const iframe=screen.querySelector('iframe');
+      if(iframe)iframe.title=currentTitle;
+    }
+  }catch(_){/* Conserva el título guardado si YouTube no responde. */}
+}
+
+const titleObserver=('IntersectionObserver' in window)
+  ?new IntersectionObserver(entries=>entries.forEach(entry=>{
+      if(entry.isIntersecting){titleObserver.unobserve(entry.target);refreshYouTubeTitle(entry.target)}
+    }),{rootMargin:'280px 0px'})
+  :null;
+document.querySelectorAll('.video').forEach(link=>titleObserver?titleObserver.observe(link):refreshYouTubeTitle(link));
+document.querySelectorAll('.video img').forEach(img=>{const id=img.closest('.video').dataset.id;let n=0;const tryNext=()=>{if(n>=variants.length)return;const test=new Image();test.onload=()=>{if(test.naturalWidth<300){n++;tryNext()}else{img.src=test.src}};test.onerror=()=>{n++;tryNext()};test.src='https://i.ytimg.com/vi/'+encodeURIComponent(id)+'/'+variants[n]};tryNext()});
+// Efecto de inclinación 3D leve siguiendo el cursor. Se desactiva en pantallas táctiles.
+if (window.matchMedia('(hover:hover) and (pointer:fine)').matches && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  document.querySelectorAll('.feature,.tile').forEach(card=>{
+    card.addEventListener('pointermove',e=>{
+      const r=card.getBoundingClientRect();
+      const x=(e.clientX-r.left)/r.width, y=(e.clientY-r.top)/r.height;
+      const ry=(x-.5)*5.5, rx=(.5-y)*5.5;
+      card.style.setProperty('--tilt-x',rx.toFixed(2)+'deg');
+      card.style.setProperty('--tilt-y',ry.toFixed(2)+'deg');
+      card.style.setProperty('--pointer-x',(x*100).toFixed(1)+'%');
+      card.style.setProperty('--pointer-y',(y*100).toFixed(1)+'%');
+    });
+    card.addEventListener('pointerleave',()=>{
+      card.style.setProperty('--tilt-x','0deg');
+      card.style.setProperty('--tilt-y','0deg');
+    });
+  });
+}
+
+// Vista previa silenciosa al pasar el cursor. Solo se carga el video que se está mirando;
+// al salir se elimina el iframe para detenerlo y liberar recursos. En móvil se abre al tocar.
+const canHoverPreview=window.matchMedia('(hover:hover) and (pointer:fine)').matches && !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const hoverPreviewTimers=new WeakMap();
+function stopHoverPreview(link){
+  const timer=hoverPreviewTimers.get(link);
+  if(timer)clearTimeout(timer);
+  hoverPreviewTimers.delete(link);
+  link.querySelector('.yt-preview')?.remove();
+  link.classList.remove('is-previewing');
+}
+function startHoverPreview(link){
+  if(!link.matches(':hover') || link.querySelector('.yt-preview'))return;
+  const id=link.dataset.id;
+  if(!id)return;
+  const wrap=document.createElement('span');
+  wrap.className='yt-preview';
+  wrap.setAttribute('aria-hidden','true');
+  const frame=document.createElement('iframe');
+  frame.src='https://www.youtube-nocookie.com/embed/'+encodeURIComponent(id)+'?autoplay=1&mute=1&controls=0&playsinline=1&rel=0&modestbranding=1&disablekb=1';
+  frame.title='Vista previa: '+(link.dataset.title||'video');
+  frame.allow='autoplay; encrypted-media; picture-in-picture';
+  frame.tabIndex=-1;
+  wrap.append(frame);
+  link.append(wrap);
+  link.classList.add('is-previewing');
+}
+if(canHoverPreview){
+  document.querySelectorAll('.video').forEach(link=>{
+    link.addEventListener('pointerenter',()=>{
+      const timer=setTimeout(()=>startHoverPreview(link),420);
+      hoverPreviewTimers.set(link,timer);
+    });
+    link.addEventListener('pointerleave',()=>stopHoverPreview(link));
+  });
+}
+
+document.querySelectorAll('.video').forEach(link=>link.addEventListener('click',e=>{e.preventDefault();stopHoverPreview(link);activeVideoLink=link;const id=link.dataset.id;title.textContent=link.dataset.title||'Proyecto';yt.href='https://www.youtube.com/watch?v='+id;screen.innerHTML='';const frame=document.createElement('iframe');frame.src='https://www.youtube-nocookie.com/embed/'+encodeURIComponent(id)+'?autoplay=1&rel=0';frame.allow='accelerometer;autoplay;clipboard-write;encrypted-media;gyroscope;picture-in-picture;web-share';frame.allowFullscreen=true;frame.title=title.textContent;screen.append(frame);modal.showModal();if(cursorArrow){cursorArrow.classList.add('is-hidden')}}));
+function closePlayer(){modal.close();screen.innerHTML='';activeVideoLink=null}document.querySelector('#close').addEventListener('click',closePlayer);modal.addEventListener('click',e=>{if(e.target===modal)closePlayer()});modal.addEventListener('close',()=>{screen.innerHTML='';activeVideoLink=null;if(cursorArrow){cursorArrow.classList.remove('is-hidden')}});
+
+// Puntero moderno: flecha precisa y pequeño indicador luminoso.
+const cursorArrow=document.querySelector('.cursor-arrow');
+if(cursorArrow&&window.matchMedia('(hover:hover) and (pointer:fine)').matches&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+  document.body.classList.add('custom-cursor');
+  let raf=0, x=-100, y=-100;
+  const paint=()=>{cursorArrow.style.transform=`translate3d(${x}px,${y}px,0)`;raf=0};
+  window.addEventListener('pointermove',e=>{
+    x=e.clientX; y=e.clientY;
+    if(!raf)raf=requestAnimationFrame(paint);
+    document.body.classList.add('cursor-ready');
+  },{passive:true});
+  document.addEventListener('pointerover',e=>{
+    const video=e.target.closest?.('.video');
+    const clickable=e.target.closest?.('a,button,[role="button"]');
+    cursorArrow.classList.toggle('is-active',!!clickable);
+  });
+  document.addEventListener('pointerdown',()=>cursorArrow.classList.add('is-pressed'));
+  document.addEventListener('pointerup',()=>cursorArrow.classList.remove('is-pressed'));
+  document.addEventListener('pointerleave',()=>document.body.classList.remove('cursor-ready'));
+  modal.addEventListener('close',()=>cursorArrow.classList.remove('is-active','is-pressed'));
+  modal.addEventListener('cancel',()=>{cursorArrow.classList.add('is-hidden');setTimeout(()=>cursorArrow.classList.remove('is-hidden'),250)});
+}
+
+</script>
+</body>
+</html>
