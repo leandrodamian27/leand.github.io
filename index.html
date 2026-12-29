@@ -175,6 +175,100 @@ button:not(.thumb) {
 }
 
 </style>
+
+<style id="v18-universal-interactions">
+/* V18 — microinteracciones para todos los elementos interactivos */
+@media (hover: hover) and (pointer: fine) {
+  :where(a, button, [role="button"], .collab, .category, .portfolio-filter,
+         .video-card, .thumb, .avatar, .collab-avatar, .sub, .hamb) {
+    -webkit-tap-highlight-color: transparent;
+    transition:
+      transform 240ms cubic-bezier(.2,.75,.25,1),
+      color 220ms ease,
+      background-color 220ms ease,
+      border-color 220ms ease,
+      box-shadow 240ms ease,
+      filter 240ms ease,
+      opacity 220ms ease;
+  }
+
+  /* Fotos de colaboradores y avatar del encabezado */
+  .collab-avatar {
+    transform: translateY(0) scale(1);
+    box-shadow: 0 0 0 0 rgba(255,255,255,0);
+  }
+  .collab:hover .collab-avatar,
+  .collab:focus-visible .collab-avatar {
+    transform: translateY(-4px) scale(1.045);
+    box-shadow: 0 8px 22px rgba(255,255,255,.12),
+                0 0 0 1px rgba(255,255,255,.12);
+  }
+  .collab-avatar img {
+    transition: transform 360ms cubic-bezier(.2,.75,.25,1), filter 300ms ease;
+  }
+  .collab:hover .collab-avatar img,
+  .collab:focus-visible .collab-avatar img {
+    transform: scale(1.07);
+    filter: brightness(1.08);
+  }
+  .avatar {
+    transition: transform 260ms cubic-bezier(.2,.75,.25,1),
+                box-shadow 260ms ease, border-color 220ms ease;
+  }
+  .avatar:hover {
+    transform: translateY(-2px) scale(1.035);
+    box-shadow: 0 7px 20px rgba(255,255,255,.12);
+    border-color: #bbb;
+  }
+
+  /* Enlaces, botones, filtros y tarjetas */
+  a:hover, button:hover, [role="button"]:hover,
+  .category:hover, .portfolio-filter:hover, .sub:hover {
+    filter: brightness(1.08);
+  }
+  a:active, button:active, [role="button"]:active,
+  .collab:active, .category:active, .portfolio-filter:active {
+    transform: scale(.975);
+  }
+  .collab {
+    transition: transform 240ms cubic-bezier(.2,.75,.25,1), color 220ms ease;
+  }
+  .collab:hover {
+    transform: translateY(-2px);
+    color: #fff;
+  }
+  .video-card:active { transform: translateY(-1px) scale(.99); }
+  .thumb { transition: border-radius 240ms ease, box-shadow 280ms ease; }
+  .thumb:active { transform: scale(.99); }
+}
+
+/* Feedback de teclado equivalente al hover */
+:where(a, button, [role="button"], .collab, .category, .portfolio-filter):focus-visible {
+  outline: 2px solid rgba(255,255,255,.8);
+  outline-offset: 3px;
+  border-radius: 8px;
+}
+
+/* En pantallas táctiles no se simula hover; se conserva la respuesta al toque */
+@media (hover: none) {
+  :where(a, button, [role="button"], .collab, .category, .portfolio-filter,
+         .video-card, .thumb) {
+    transition: transform 160ms ease, opacity 160ms ease;
+  }
+  :where(a, button, [role="button"], .collab, .category, .portfolio-filter):active {
+    transform: scale(.98);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :where(a, button, [role="button"], .collab, .category, .portfolio-filter,
+         .video-card, .thumb, .avatar, .collab-avatar, .collab-avatar img) {
+    transition: none !important;
+    animation: none !important;
+  }
+}
+</style>
+
 </head><body>
 <header class="top" id="top"><button aria-expanded="false" aria-label="Abrir menú" class="hamb" id="menu-toggle" type="button">☰</button><a aria-label="Volver al inicio de la página" class="logo" href="#top" id="home-logo">leand<b>.</b></a><input aria-label="Buscar trabajos o proyectos" class="search" id="search-input" placeholder="Buscar trabajos o proyectos…" type="search"/><a class="freebie" href="https://youtu.be/dQw4w9WgXcQ" rel="noopener noreferrer" target="_blank">Trabajos gratuitos</a></header>
 <div aria-hidden="true" class="nav-backdrop" id="nav-backdrop"></div><div class="layout"><aside aria-label="Navegación principal" id="sidebar"><a class="active" data-page="inicio" href="#inicio"><span class="nav-icon">⌂</span><span class="nav-text">Inicio</span></a><a data-page="trabajos" href="#trabajos"><span class="nav-icon">▣</span><span class="nav-text">Trabajos</span></a><a data-page="colaboraciones" href="#colaboraciones"><span class="nav-icon">♧</span><span class="nav-text">Colaboraciones</span></a></aside><main>
