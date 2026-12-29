@@ -267,6 +267,31 @@ button:not(.thumb) {
     animation: none !important;
   }
 }
+
+/* Ajustes móviles: avatar circular y encabezado sin superposición */
+@media (max-width: 560px) {
+  .top {
+    position: relative;
+    top: auto;
+  }
+  .avatar {
+    width: 58px !important;
+    height: 58px !important;
+    min-width: 58px;
+    min-height: 58px;
+    flex: 0 0 58px;
+    aspect-ratio: 1 / 1;
+    border-radius: 50%;
+    overflow: hidden;
+  }
+  .avatar img {
+    width: 100%;
+    height: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 50%;
+  }
+}
 </style>
 
 </head><body>
